@@ -1,0 +1,4 @@
+[submodule "third_party/tokenizers"]
+	path = third_party/tokenizers
+	url = https://github.com/huggingface/tokenizers.git
+

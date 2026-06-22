@@ -1,0 +1,40 @@
+# Build outputs
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Generated audio and logs
+*.wav
+*.mp3
+*.pcm
+*.log
+out-*
+
+# Local model/checkpoint artifacts
+models/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+*.npy
+*.npz
+
+# Python/dev cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+
+# Vendored dependency build caches
+vendor/tokenizers.cpp/build/
+vendor/tokenizers.cpp/build-*/
+vendor/tokenizers.cpp/third_party/icu4c-install/
+
